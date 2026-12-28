@@ -1,0 +1,26 @@
+:root{color:#292234;background:#f5eee6;font-family:system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px clamp(18px,7vw,96px);background:#391f48;color:#fff}
+a{color:inherit;text-decoration:none}
+.brand{font:bold 28px Georgia,serif}
+nav,.pagination{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+nav a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+main{max-width:1040px;margin:auto;padding:32px clamp(16px,4vw,40px)}
+.title{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+h1{font:700 clamp(40px,7vw,72px)/1 Georgia,serif;margin:0}
+h2{font:700 22px Georgia,serif;margin:0 0 12px}
+.totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:20px}
+.totals section,.panel{border:1px solid #d7c5d3;border-radius:12px;background:#fff8f0;padding:20px}
+.totals section:last-child{background:#e8cee9}
+.totals strong{font-size:clamp(20px,3vw,30px);overflow-wrap:anywhere}
+ul{list-style:none;padding:0;margin:0}
+li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #e5d5dd;padding:14px 0;overflow-wrap:anywhere}
+li small{display:block;margin-top:4px}
+form{display:grid;gap:16px;max-width:560px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,button{border-radius:6px;border:1px solid #a883a2;padding:9px 12px;font:inherit}
+button{background:#542a64;color:#fff;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+.pagination{margin-top:16px}
+[role=alert]{color:#842345}
