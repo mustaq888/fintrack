@@ -2,11 +2,17 @@
 
 A personal finance portfolio project with three React routes for reviewing monthly cash flow, browsing a paginated ledger and recording income or expenses. Spring Boot validates amounts and writes exact decimal values to PostgreSQL. Flyway applies the versioned schema.
 
+## Live demo
+
+[Explore the password-free FinTrack demo](https://fintrack-mustaq888.vercel.app/?demo=1) to browse a fictional ledger and monthly cash-flow report.
+
+The [private operator workspace](https://fintrack-mustaq888.vercel.app/) connects to Neon PostgreSQL through the Render API. The deployment owner can retrieve `FINTRACK_OPERATOR_PASSWORD` in Render. A synthetic expense was written and verified after reload.
+
 ## Run locally
 
 Start a fresh PostgreSQL database named `fintrack`. Set `FINTRACK_DB_PASSWORD` in your shell and configure `FINTRACK_DB_USER` and `FINTRACK_JDBC_URL` if using a different account or connection. Start the API with `mvn spring-boot:run` (Java 21). In `frontend`, run `npm ci` then `npm run dev`. Vite proxies API requests to port 8080.
 
-Keep this iteration on localhost or a private network. It uses a single ledger and has no sign-in yet. Use synthetic entries only. Public hosting requires authentication and per-user data scoping.
+The hosted workspace is a single-operator demo. Use synthetic entries only. To enable operator authentication on a hosted instance, set `FINTRACK_OPERATOR_PASSWORD` and `FINTRACK_BIND_ADDRESS`. The default local backend binds to loopback.
 
 ## API
 
